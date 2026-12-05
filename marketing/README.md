@@ -14,5 +14,6 @@ görseller ve Reels videoları, tasarım şablonu (`gen.py`, `base.css`) bulunur
 ## Haftalar
 
 - 2026-10-27: Ajans vs ajansAI karşılaştırması, işletme Reels'i, freelance carousel'i, bireysel Reels, fiyatlar, nasıl çalışır.
+- 2026-12-14: Yılbaşına son iki hafta: kampanyan kimseyi beklemesin (17 gün), Instagram reklamı için 4 soru carousel'i, "aynı mesaj, iki farklı son" Reels'i, freelancer'a akşam 9'daki son dakika talebi carousel'i, hafta sonu paylaşımları öğle arasında, yılbaşı davetiyesi Reels'i (bireysel), 2027 kararı: sosyal medyanı kendin yönet.
 
 Sosyal medya ajanı (zamanlanmış görev, cumartesi) planı olmayan ilk haftayı hazırlar ve PR açar.
