@@ -14,5 +14,6 @@ görseller ve Reels videoları, tasarım şablonu (`gen.py`, `base.css`) bulunur
 ## Haftalar
 
 - 2026-10-27: Ajans vs ajansAI karşılaştırması, işletme Reels'i, freelance carousel'i, bireysel Reels, fiyatlar, nasıl çalışır.
+- 2026-12-21: Yılbaşından önceki son hafta: yılın en uzun gecesi (21 Aralık) ile kampanyan 5 dakika, yeni yılın 4 duyurusu carousel'i, "Dönüş bekliyoruz" yıl sonu Reels'i, freelancer'a Ocak'taki yeni müşterinin ilk haftası carousel'i, küçük dükkân büyük vitrin, 2027 hedefleri telefon ekranında Reels'i (bireysel), Ocak'ın ilk haftası bu akşam planlı.
 
 Sosyal medya ajanı (zamanlanmış görev, cumartesi) planı olmayan ilk haftayı hazırlar ve PR açar.
