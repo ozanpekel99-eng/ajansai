@@ -296,3 +296,20 @@ def usage_stats(days: int = 30) -> dict:
                       "plan": p.plan_id, "amount": float(p.amount_try), "currency": p.currency, "status": p.status,
                       "sandbox": bool(p.sandbox), "at": p.created_at.isoformat()} for p in pays],
     }
+
+
+class SelfPlan(BaseModel):
+    plan: str = "ajans"  # en üst paket (Advanced)
+    days: int = Field(30, ge=1, le=365)
+
+
+@router.post("/self-plan")
+def self_plan(p: SelfPlan, user: dict = Depends(_admin)):
+    """Yönetici kendi hesabına ödemesiz test paketi tanımlar (kredi sıfırlanır, iyzico'ya gidilmez)."""
+    from app.services.plans import PLANS
+    from app.services.usage_service import activate_plan, get_usage
+
+    if p.plan not in PLANS or not PLANS[p.plan].get("credits"):
+        raise HTTPException(status_code=400, detail="Geçersiz paket.")
+    activate_plan(user["id"], p.plan, days=p.days)
+    return {"ok": True, "plan": p.plan, "usage": get_usage(user["id"])}

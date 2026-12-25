@@ -1338,3 +1338,14 @@ def test_openai_image_sends_quality(monkeypatch):
     gateway_media._openai_image("openai/gpt-image-2", "p", "1:1", ["https://x/a.png"])
     assert sent[0]["providerOptions"] == {"openai": {"quality": "high"}}
     assert sent[1]["providerOptions"] == {"openai": {"quality": "medium", "input_fidelity": "high"}}
+
+
+def test_admin_self_plan(client, monkeypatch):
+    monkeypatch.setattr(config, "ADMIN_EMAILS", {"admin@example.com"})
+    admin = register(client, "admin@example.com")
+    user = register(client, "user@example.com")
+    assert client.post("/api/admin/self-plan", json={}, headers=auth(user)).status_code == 403
+    r = client.post("/api/admin/self-plan", json={}, headers=auth(admin)).json()
+    assert r["ok"] and r["plan"] == "ajans"
+    assert r["usage"]["plan"] == "ajans" and r["usage"]["credits"]["remaining"] == 1000
+    assert client.post("/api/admin/self-plan", json={"plan": "kredi_100"}, headers=auth(admin)).status_code == 400
