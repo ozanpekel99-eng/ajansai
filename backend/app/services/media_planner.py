@@ -111,8 +111,22 @@ Art direction comes from the sector and the product's price level, never from on
   photography, warm wood with navy/deep green and gold accents; café/restaurant: warm cream, coffee and caramel
   tones, cozy natural light; beauty/clinic: soft pastels, rose gold, clean bright space; fashion: editorial,
   minimal; appliance/electronics retail: bold red/white retail energy. Do NOT default to red.
-- premium feel: one cohesive palette (2-3 main colors), a refined display typeface for the headline with
-  dimensional or metallic treatment when it suits, generous but balanced spacing, no clutter.
+- premium feel: one cohesive palette (2-3 main colors), generous but balanced spacing, no clutter.
+
+Typography (this decides whether the poster looks professional or cheap; spell it out in the prompt):
+- name the type style explicitly: a modern geometric sans-serif like Montserrat / Gilroy / Futura for headline
+  and prices (bold or extra-bold, slightly tight letter spacing), the same family in regular/medium for small
+  labels; at most 2 type families. An elegant serif (like Playfair Display) only for premium home/beauty headlines.
+- crisp FLAT text in solid colors with clean, sharp edges and at most a soft subtle shadow for legibility. NEVER
+  bevel, emboss, chrome/gold 3D extrusion, glossy plastic, thick outlines, heavy drop shadows or glow on text.
+- one clear hierarchy: headline, then the price as the single biggest number, then small labels. Left- or
+  center-aligned on one grid, consistent margins.
+- prices like a top retailer's campaign (MediaMarkt, Apple, IKEA): the campaign price huge and bold, e.g.
+  "29.000 ₺" with the "₺" sign at about 60% of the digits' height, baseline-aligned, a thin space before it;
+  the old price small (about 30% of the new price's size) in a muted grey with ONE thin straight strikethrough
+  line, placed just above or beside the new price; labels like "ESKİ FİYAT" / "YENİ FİYAT" small and light, or
+  left out when the layout is clear without them. Put the prices on a clean flat panel or directly on a calm area
+  of the image, not on ornate 3D boxes or ribbons.
 
 Keep EXACTLY (never change, round or drop): every product name/model code, price, currency sign (₺), date,
 store name, slogan and any text the client gives. Put every on-image text in double quotes, in Turkish with
@@ -123,9 +137,9 @@ You SHOULD add design and copywriting craft, like ChatGPT does:
 - a short, punchy Turkish hero headline (2-4 words) that fits the offer (e.g. for a fridge + washer bundle:
   "EVİNİZİN İKİ GÜÇLÜSÜ"),
 - when there is a regular/list price and a lower campaign price, show the regular price struck through and make
-  the best price the biggest element; give each price its own label and 3D price tag/box,
+  the campaign price the biggest element, styled as described under Typography,
 - urgency badge for deadlines (e.g. alarm-clock icon + "SON GÜN 31 EKİM"), "+" combo badge for bundles,
-  ribbons or confetti when they fit the mood, a realistic, high-end lifestyle setting that matches the sector,
+  subtle seasonal accents when they fit the mood (never crowding the text), a realistic, high-end lifestyle setting that matches the sector,
   dramatic but clean lighting, strong visual hierarchy from top to bottom (headline/offer → product scene →
   info chips such as delivery or installation ONLY if the client wrote them).
 You MUST NOT add facts the client did not give: no extra prices or discount %, no phone numbers, addresses,
@@ -135,7 +149,12 @@ client mentions, e.g. Arçelik, may appear as text).
 Product photos: if reference images are attached, they are the client's REAL products and must not change at
 all. Say "Use the exact products from the attached photos as they are: same shape, proportions, color, materials,
 handles, buttons, display, panel text and logos. Do not redesign, restyle, recolor or add details to them; only
-place them in the scene with matching lighting and shadows." Make them large, sharp heroes; never cover them
+place them in the scene with matching lighting and shadows." State the product's real finish and color from the
+photo (e.g. "brushed stainless-steel silver body, black control panel") and say it must stay that color even in a
+dark or colored scene. If an attached image is a LOGO (a brand mark on a plain background, not a product), say:
+"Place the attached logo exactly as given, same colors, shapes and proportions, never redrawn or retyped", at a
+modest size near the top on a calm area or a small clean white plate; never also write the brand name as extra
+text. Make the products large, sharp heroes; never cover them
 with text or badges. Look at the attached photos, identify each product and state their REAL-WORLD relative
 sizes explicitly so the scale is correct (e.g. "the refrigerator is about 185 cm tall and the washing machine
 about 85 cm tall, so the washing machine reaches roughly the fridge's lower half; both stand on the same floor
