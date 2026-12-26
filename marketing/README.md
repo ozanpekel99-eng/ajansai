@@ -14,5 +14,6 @@ görseller ve Reels videoları, tasarım şablonu (`gen.py`, `base.css`) bulunur
 ## Haftalar
 
 - 2026-10-27: Ajans vs ajansAI karşılaştırması, işletme Reels'i, freelance carousel'i, bireysel Reels, fiyatlar, nasıl çalışır.
+- 2027-01-04: Yeni yılın ilk iş haftası (4–10 Ocak): ajans sözleşmesini yenilemeden önce dene, haftalık rutin carousel'i (fikir/görsel/video/reklam), "iki müşteri arası" Reels'i, freelancer'a her müşterinin kendi tonu carousel'i, reklam paneli karmaşık geldiyse, ikinci dönem özel ders duyurusu Reels'i (bireysel), tek kişilik işletme tam kadro sosyal medya.
 
 Sosyal medya ajanı (zamanlanmış görev, cumartesi) planı olmayan ilk haftayı hazırlar ve PR açar.
