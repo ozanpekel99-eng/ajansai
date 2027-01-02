@@ -14,5 +14,6 @@ görseller ve Reels videoları, tasarım şablonu (`gen.py`, `base.css`) bulunur
 ## Haftalar
 
 - 2026-10-27: Ajans vs ajansAI karşılaştırması, işletme Reels'i, freelance carousel'i, bireysel Reels, fiyatlar, nasıl çalışır.
+- 2027-01-11: Yarıyıl tatili ve Ramazan hazırlığı haftası (11–17 Ocak): Ocak faturalarından ajans ücretini sil, yarıyıl tatili 4 işletme 4 cümle carousel'i, "Ramazan'a 4 hafta" işletme Reels'i, freelancer'a Şubat'ta iç içe iki sezon (Ramazan + 14 Şubat) carousel'i, ilk reklamını bu hafta sonu ver, ikinci el satış ilanı Reels'i (bireysel), müşterinin sorusu yarınki gönderin.
 
 Sosyal medya ajanı (zamanlanmış görev, cumartesi) planı olmayan ilk haftayı hazırlar ve PR açar.
